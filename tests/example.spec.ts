@@ -1,8 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { saveScreenshot } from './helpers/save-screenshot';
-
-const sleep = (ms: number): Promise<void> => 
-  new Promise((resolve) => setTimeout(resolve, ms));
+import { sleep } from './helpers/sleep';
 
 test('has title', async ({ page }) => {
   await page.goto('https://playwright.dev/');
