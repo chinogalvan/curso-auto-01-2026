@@ -2,10 +2,10 @@ import { test, expect} from "@playwright/test"
 import { saveScreenshot } from './helpers/save-screenshot';
 import { sleep } from './helpers/sleep';
 
-test('test', async ({ page }) => {
+// test('test', async ({ page }) => {
 
-  const testCaseName = 'TC001_ValidateLogIn';
-  let i = 1;
+//   const testCaseName = 'TC001_ValidateLogIn';
+//   let i = 1;
     // await page.goto('https://omnipizza-frontend.onrender.com/');    
     // await page.getByTestId('market-MX').click();
     // await page.getByTestId('username-desktop').click();
@@ -20,4 +20,4 @@ test('test', async ({ page }) => {
     // await saveScreenshot(page, testCaseName, i++);
     // await sleep(5000);
     
-});
+// });
