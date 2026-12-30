@@ -7,10 +7,14 @@ const sleep = (ms: number): Promise<void> =>
 test('has title', async ({ page }) => {
   await page.goto('https://playwright.dev/');
 
+  const testCaseName = 'CP001_HasTitle';
+  let counter = 1;
+
   await sleep(3000); // Waits for 2000ms (2 seconds)
 
   // Expect a title "to contain" a substring.
   await expect(page).toHaveTitle(/Playwright/);
+  await saveScreenshot(page, testCaseName, counter++);
 
   await sleep(3000); // Waits for 2000ms (2 seconds)
 });
